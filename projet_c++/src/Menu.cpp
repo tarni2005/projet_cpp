@@ -14,7 +14,7 @@ Menu::Menu(sf::RenderWindow& window)
 
     // ── Titre ────────────────────────────────────────────────
     m_title.setFont(font);
-    m_title.setString("JEU DE CACHETTE");
+    m_title.setString("MIDNIGHT RUN");
     m_title.setCharacterSize(72);
     m_title.setFillColor(sf::Color(255, 200, 50));
     m_title.setStyle(sf::Text::Bold);
@@ -31,7 +31,7 @@ Menu::Menu(sf::RenderWindow& window)
     m_aboutText.setCharacterSize(24);
     m_aboutText.setFillColor(sf::Color::White);
     m_aboutText.setString(
-        "JEU DE CACHETTE 2D\n\n"
+        "MIDNIGHT RUN\n\n"
         "Courez jusqu'au bunker avant la fin du temps imparti.\n"
         "Evitez les obstacles au sol (barbelés, rochers)\n"
         "et en l'air (drones, oiseaux).\n\n"

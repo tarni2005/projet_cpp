@@ -427,7 +427,7 @@ void Game::renderHUD() {
         for (int i = 0; i < Settings::PLAYER_MAX_LIVES; ++i) {
             sf::Sprite heart;
             heart.setTexture(i < m_player->getLives() ? fullHeart : emptyHeart);
-            heart.setScale(0.05f, 0.05f); // Ajuster selon la taille des textures
+            heart.setScale(0.5f, 0.5f); // Ajuster selon la taille des textures
             heart.setPosition(20.f + i * 45.f, 15.f);
             m_window.draw(heart);
         }
